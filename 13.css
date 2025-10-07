@@ -1,0 +1,531 @@
+html{
+-ms-text-size-adjust:100%;
+-webkit-text-size-adjust:100%;
+height:100%;
+}
+body{
+text-rendering:optimizeLegibility;
+-webkit-font-smoothing:antialiased;
+height:100%;
+
+-moz-user-select:none;
+-webkit-user-select:none;
+-ms-user-select:none;
+-o-user-select:none;
+user-select:none;
+
+overflow:scroll;
+-webkit-overflow-scrolling:touch;
+}
+*, *:before, *:after{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;-o-box-sizing:border-box;box-sizing:border-box;}
+dd,p,input,textarea{
+-moz-user-select:auto;
+-webkit-user-select:auto;
+-ms-user-select:auto;
+-o-user-select:auto;
+user-select:auto;
+}
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video{
+margin:0;
+padding:0;
+border:0;
+vertical-align:baseline;
+line-height:1.5;
+font:100 100% "Myriad Set Pro","Lucida Grande",Myriad,Lucida,Pragmatica,Verdana,Geneva,Helvetica,Play,Arial,sans-serif;
+text-rendering:geometricPrecision;
+}
+body{
+color:#333;
+background:#F8F6ED;
+display:block;
+font-size:12pt;
+}
+*{
+font-size:100%;
+-webkit-appearance:none;
+-moz-appearance:none;
+outline:none;/*убираем рамку вокруг ссылок и кнопок*/
+-webkit-text-size-adjust:none;/*фиксим баг в IOS cо шкалированием в landscape*/
+-webkit-touch-callout:none;/*если надо, то запрещаем выделение текста*/
+-webkit-tap-highlight-color:rgba(0,0,0,0);/*убираем фон подсветки ссылок и кнопок*/
+}
+label,button,input[type=submit],a[href],.go{
+cursor:pointer;
+}
+h1,h2,h3,h4,h5,h6,th,.m a[name]{color:#609030;}
+h1,h2,h3,h4,h5,h6,blockquote,q,pre{font-variant:small-caps;}
+h1,h2,h3,b,strong{font-weight:bold;}
+h1,h2,h3,h4,h5,h6,.m a[name]{
+display:block;
+font-size:2em;
+margin:15px 10px 10px;
+text-decoration:none;
+}
+p{word-wrap:break-word;}
+ul{
+clear:both;
+display:block;
+}
+ul:not([class]) li{
+	margin:10px 10px 10px 2em;
+}
+/*	Нумерованный список с подпунктами	*/
+ol{counter-reset:list1;li:before{counter-increment:list1;content:counter(list1) '. ';}
+ol{counter-reset:list2;li:before{counter-increment:list2;content:counter(list1) '.' counter(list2) '. ';}
+ol{counter-reset:list3;li:before{counter-increment:list3;content:counter(list1) '.' counter(list2) '.' counter(list3) '. ';}}}
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+a:active, a:focus, a:hover{
+outline:0;
+}
+blockquote,q{
+padding:0 0 0 16px;
+margin:15px 20px 15px 10px;
+}
+blockquote{
+border-left:3px solid #e7e9ec;
+}
+.m a[href]{
+text-decoration:underline;
+color:#3096C3;
+}
+.up{
+border-bottom:2px solid #EEEEEE;
+background:#2F2E2C;
+color:#fff;
+margin:0 0 15px 0;
+}
+
+.nav a{
+display:inline-block;
+padding:10px 15px;
+}
+
+.up a:hover{
+background:#6EAB36;
+color:#fff;
+}
+.b a:not(:hover){
+transition:1s;
+}
+.dn a:hover{
+background:#6EAB36;
+color:#fff;
+transition:all 0.5s ease-in-out;
+}
+
+.dn{
+background-color:#2F2E2C;
+color:#fff;
+}
+.ps{
+border-top:2px solid #EEEEEE;
+background:#F8F8F8;
+font-size:12pt;
+line-height:3;
+}
+
+.up ol,.up ul{
+list-style:none;
+list-style-image:none;
+}
+
+.m{
+margin:0 auto;
+max-width:100%;
+min-height:90%;
+}
+.m p,.m ul,.m ol{
+padding:10 15px;
+margin:10px;
+}
+
+.w{
+color:#D36333;
+}
+
+
+.b{
+list-style:none;
+margin:0;
+padding:0;
+background-color:#fff;
+}
+.b li{
+max-width:100%;
+display:inline-block;
+padding:15px 20px;
+overflow:hidden;
+text-align:left;
+vertical-align:middle;
+-webkit-font-smoothing:subpixel-antialiased;
+color:#333;
+background-color:inherit;
+margin:1px;
+}
+.b li a{
+display:block;
+text-decoration:none !important;
+}
+.b li b{
+display:block;
+text-transform:uppercase;
+}
+
+.r{text-align:right;}
+.l{text-align:left;}
+.c{text-align:center;}
+.ss{font-size:0.75em;}
+.sl{font-size:1.5em;}
+
+@media all and (orientation:portrait) and (max-width:680px){
+.b li{
+width:100%;
+display:block;
+}
+.nav a{
+max-width:100%;
+display:block;
+padding:10px 15px;
+border-bottom:1px solid #F8F6ED;
+text-align:left;
+}
+.nav a:after{
+content:&#8250;
+}
+}
+
+@media only screen and (min-width:685px){
+.m{
+width:100%;
+}
+.b li{
+width:49%;
+}
+}
+@media only screen and (min-width:940px){
+.m{
+max-width:50em;
+}
+.b li{
+width:33%;
+}
+}
+@media handheld, only screen and (max-width:480px){
+.ps,.up{
+display:none;
+}
+}
+@media only screen and (min-width:80px) and (max-width:680px){
+.m{
+width:100%;
+}
+.m ul,.m ol{
+list-style:none;
+padding:0;
+margin:0;
+}
+.m li{
+margin:1px;
+padding:7px 9px 6px;
+background:#fff;
+}
+.b{
+background:inherit;
+}
+.b li{
+background:#fff;
+width:100%;
+margin:1px;
+}
+.b li:nth-child(1){border-left:5px solid #3498db;}
+.b li:nth-child(2){border-left:5px solid #9b59b6;}
+.b li:nth-child(3){border-left:5px solid #33496e;}
+.b li:nth-child(4){border-left:5px solid #1abc9c;}
+.b li:nth-child(5){border-left:5px solid #2ecc71;}
+.b li:nth-child(6){border-left:5px solid #f1c40f;}
+.b li:nth-child(7){border-left:5px solid #e67e22;}
+.b li:nth-child(8){border-left:5px solid #e74c3c;}
+.b li:nth-child(9){border-left:5px solid #95A5A6;}
+}
+
+.top{
+list-style:none;
+text-align:center;
+}
+.top li{
+padding:0 10px 10px;
+text-align:center;
+min-height:5em;
+display:block;
+float:right;
+}
+.top li b{
+display:block;
+font-size:20pt;
+}
+
+.top form{
+margin:auto 0;
+min-height:100%;
+vertical-align:middle;
+color:#21C286;
+text-align:center;
+display:block;
+margin:10px 0 0;
+}
+.top input:focus{
+background:#fff;
+min-width:20em;
+}
+.top input{
+border:none;
+outline:none;
+background:inherit;
+margin:1px;
+padding:10px;
+max-width:100%;
+color:#21C286;
+}
+
+form,form *{margin:0;padding:0;}
+.m form{
+margin:1em auto;
+background:#F0F0F0;
+display:block;
+width:auto;
+max-width:40em;
+min-width:10em;
+border:1px solid silver;
+border-radius:3px;
+}
+.m form h6{
+margin:0;
+padding:10px 20px 15px 20px;
+border-bottom:1px solid silver;
+color:#696969;
+background:#E0E0E0;
+}
+.m label{
+padding:5px 15px;
+display:block;
+text-align:left;
+margin:1em;
+}
+.m input,.m textarea{
+padding:10px;
+margin:5px auto;
+display:block;
+outline:none;
+border:1px solid silver;
+border-radius:3px;
+width:99%;
+}
+
+table{
+border-collapse:collapse;
+border-spacing:0;
+min-width:80%;
+max-width:100%;
+margin:10px auto;
+background:#eaebec;
+border:1px solid #e0e0e0;
+}
+tr{
+text-align:center;
+padding-left:20px;
+word-wrap:break-word;
+border-bottom:1px solid #e0e0e0;
+}
+th{
+padding:10px;
+background:#efffef;
+border-left:1px solid #e0e0e0;
+font-weight:700;
+}
+td{
+padding:10px;
+border-left:1px solid #e0e0e0;
+background:#f3f3f3;
+}
+tr:nth-child(odd) td{
+background:#f6f6f6;
+}
+tr:first-child th{
+background:#efefef;
+font-size:0.8em;
+font-weight:100;
+}
+tr:last-child td{
+border-bottom:0;
+}
+tr:hover td{
+background:#e6e6e6;
+}
+th:first-child,
+td:first-child{
+text-align:left;
+padding-left:20px;
+border-left:0;
+}
+
+ul.tag{
+text-align:center;
+margin:15px 0;
+padding:0;
+list-style:none;
+}
+.tag li{
+display:inline-block;
+margin:0;
+padding:0;
+}
+.tag a[href]{
+background:inherit;
+text-decoration:none;
+line-height:2em;
+height:2em;
+display:inline-block;
+border-radius:3px;
+border:1px solid;
+color:#3096C3;
+margin:5px;
+padding:0 8px;
+text-decoration:none;
+font-variant:small-caps;
+white-space:nowrap;
+}
+.go{
+margin:10px 15px;
+min-width:240px;
+padding:10px 15px;
+border:1px solid;
+color:#21C286;
+font:14px/40px RobotoMedium;
+color:#333;
+background:#fff;
+}
+.go:hover{
+color:#fff !important;
+background-color:#21C286;
+text-decoration:none !important;
+}
+td s+b,.red{
+color:#F33;
+}
+
+.logo:before{
+content:"¤";
+min-width:2em;
+}
+.logo:hover:before{
+content:"≡";
+}
+.ph:after{
+content:" +7(985)345-61-72";
+}
+
+.m dl{
+display:block;
+margin:10px auto;
+text-align:center;
+}
+.m dt,.m dd{
+min-height:1em;
+line-height:1;
+display:inline-block;
+vertical-align:top;
+margin:0;
+padding:0 0 9px 0;
+text-align:left;
+}
+.m dt{
+color:#6EAB36;
+width:36%;
+}
+.m dd{
+width:52%;
+}
+/* Mobile Screen Resizing */
+@-webkit-viewport{width:device-width;zoom:1.0;}
+@-moz-viewport{width:device-width;zoom:1.0;}
+@-ms-viewport{width:device-width;zoom:1.0;}
+@-o-viewport{width:device-width;zoom:1.0;}
+@viewport{width:device-width;zoom:1.0;}
+
+
+
+
+/*	СТАТИСТИКА	*/
+
+/* Инициализируем счетчики */
+body {
+    counter-reset:
+        num-post-sections 1
+            /* Количество заголовков/секций в топике. Обратите внимание, что счетчику можно передать начальное значение. */
+            /* В данном случае это единица, потому что один заголовок уже есть вне блока .m */
+        num-code-listings  /* Листинги кода code и pre */
+        num-bq             /* цитаты */
+        num-br             /* break-lines */
+        num-links          /* ссылки */
+        num-links-internal /* внутренние ссылки */
+        num-links-rel-tag  /* ссылки тэгов rel='tag' */
+        num-img             /* изображения */
+    ;
+}
+/* Инкрементируем счетчики. */
+body .m h4,
+body .m h5,
+body .m h6 { counter-increment: num-post-sections; }
+body .m code,
+body .m pre { counter-increment: num-code-listings; }
+body .m img { counter-increment: num-img; }
+body .m blockquote { counter-increment: num-bq; }
+body .m br { counter-increment: num-br; }
+
+body .m a[href] {     /* все ссыкли */
+        counter-increment: num-links;
+}
+body .m a[href^="http://habrahabr.ru/"],
+body .m a[href^="/"] { /* внутренние ссыкли */
+        counter-increment:
+            num-links
+            num-links-internal;
+}
+body a[rel="tag"] { /* теги */
+        counter-increment:
+            num-links
+            num-links-rel-tag;
+}
+/* Показываем результат счетчиков
+body:after {
+    clear:both;
+    display: block;
+    background:#9cc;
+    border:1px solid #79B1D4;
+    padding:10px;
+    margin:0 35px;
+    white-space:pre;
+    content:
+        "This topic contains: \a"
+        "Sections - " counter(num-post-sections) ",\a"
+        "Code listings - " counter(num-code-listings) ",\a"
+        "Links - " counter(num-links) ", " counter(num-links-internal) " internal and "
+        counter(num-links-rel-tag)" tags, \a"
+        "Images - " counter(num-img) ",\a"
+        "Quotes - " counter(num-bq) ",\a"
+        "Break lines - " counter(num-br) "\a"
+    ;
+}
+*/
+.m1eml:after{content:"m@2828.ru";}
+.m1tel:after{content:"+7(985)345-61-72";}
+.m1adr:after{content:"г. Москва, Пятницкое ш.,12к2 (м. Волоколамская)";}
+.m2adr:after{content:"г. Москва, Расплетина, 3к3 (м. Октяборьское поле)";}
+.m3adr:after{content:"г. Москва, Рязанский пр.,26 (м. Рязанский проспект)";}
+.m4adr:after{content:"МО, г. Краснознаменск, Шлыкова, 1";}
+.m5adr:after{content:"МО, г. Краснознаменск, Краснознаменная, 21";}

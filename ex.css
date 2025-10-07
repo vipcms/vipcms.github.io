@@ -1,0 +1,160 @@
+/* KM: Кнопки.Fix */
+
+#b2m{
+    font-size: 42px;
+    line-height: 1;
+
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    left: 0;
+
+    padding: 8px 16px;
+
+    cursor: pointer;
+    text-align: right;
+}
+
+#b2f{
+    position: fixed;
+    z-index: 1;
+    z-index: 9990;
+    right: 10%;
+    bottom: 0;
+
+    box-shadow: 0 0 10px #000;
+}
+#b2f{
+    font-size: 18px;
+    line-height: 42px;
+
+    display: inline-block;
+    overflow: hidden;
+
+    height: 42px;
+    margin: 0 0 10px;
+    padding: 0 16px;
+
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 15px;
+    background-color: #303030;
+
+    /* background: #5c6063; */
+    /* opacity: 0.95; */
+}
+/*
+#b2f:after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 24px;
+    height: 24px;
+    background-image: url(phone.png);
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    background-size: contain;
+}
+ */
+#b2f:hover{
+    background: #c03c29;
+}
+
+
+/* KM: Модальное окно: Название + кнопка закрыть */
+[href='~~']{
+    font-size: 24px;
+    line-height: 1;
+    line-height: 40px;
+
+    position: relative;
+
+    display: block;
+
+    padding: 0;
+
+    text-align: left;
+    text-decoration: none !important;
+
+    border: none !important;
+    outline: none !important;
+}
+[href='~~']::after{
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+
+    content: '×';
+
+    opacity: .8;
+}
+[href='~~']:hover::after{
+    opacity: 1;
+}
+
+/* KM: Формы.модальные */
+.kalinin{
+    position: fixed;
+    /* z-index: 99999; */
+    top: 0;
+    right: 0;
+    bottom: 0;
+
+    display: block;
+
+    width: 272px;
+    min-height: 100vh;
+    margin-left: 310px;
+    padding: 30px 40px 15px;
+
+    opacity: .96;
+    color: #fff;
+    border-radius: 4px 0 0 4px;
+    /*
+    -webkit-transition: left .3s;
+       -moz-transition: left .3s;
+            transition: left .3s;
+    background: #16a085;
+    */
+    background: #5c6063;
+}
+.kalinin a{
+    border-bottom: 1px dotted #ccc;
+}
+.kalinin p,
+.kalinin label{
+    display: block;
+
+    margin: 0 0 15px 0;
+}
+.kalinin input[type=submit],
+.kalinin input[type=text],
+.kalinin input[type=phone]{
+    width: 100%;
+    margin: 0 0 15px 0;
+    padding: 8px 5px;
+
+    -webkit-background-clip: padding-box;
+       -moz-background-clip: padding;
+            background-clip: padding-box;
+}
+.kalinin input[type=text],
+.kalinin input[type=phone]{
+    transition: border .25s ease-out 0s;
+
+    color: #959595 !important;
+    border: 1px solid #f9f9f9 !important;
+    -webkit-border-radius: 4px / 3px;
+       -moz-border-radius: 4px / 3px;
+            border-radius: 4px / 3px;
+    outline: medium none;
+    background-color: #fff !important;
+}
+.kalinin input[type=submit]{
+    color: #fff !important;
+    border: none !important;
+    border-radius: 3px;
+    background-color: #e63b2b;
+}

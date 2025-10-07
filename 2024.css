@@ -1,0 +1,132 @@
+*,
+*:before,
+*:after{
+    font: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+
+    margin: 0;
+    margin-block-start: 0;
+    margin-block-end: 0;
+
+    padding: 0;
+
+    list-style: none;
+
+    text-decoration: none;
+
+    color: inherit;
+    border: none;
+    outline: none;
+    background: none;
+    -webkit-box-shadow: none;
+       -moz-box-shadow: none;
+            box-shadow: none;
+
+    -webkit-tap-highlight-color: rgba(0,0,0,0);
+}
+*,
+*:before,
+*:after{
+    box-sizing: border-box;
+}
+
+html,
+body{
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+}
+body{
+	font-family: pragmatica,Roboto,haas,EllipsisFallback,"Lucida Sans Unicode",-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+	display: flex;
+	flex-flow: column wrap;
+	justify-content: space-between;
+	font-size: 18px;
+	line-height: 1.5;
+}
+body:after{
+	content: 'СПАСИБО 2024 © г.Москва. Великая Россия. Российская империя.';
+	display: block;
+	font-size: 12px;
+	margin: 2rem;
+	text-align: center;
+}
+b,strong,em{
+	font-weight: bolder;
+	opacity: .9;
+}
+h1,h2,h3,h4,h5,h6{
+	font-size: 3.2rem;
+    line-height: 1.25;
+	padding: 2rem 1rem 1rem;
+	opacity: .9;
+}
+p{
+	margin: 0 1rem 2rem;
+}
+q{
+	display: block;
+	margin: 2rem auto;
+	padding: 1.5rem;
+	background: #f0f0f0;
+	border: 1px solid #cfcfcf;
+}
+.q{
+	background: #f0fff0;
+}
+.al{
+    text-align: left;
+}
+.ac{
+    text-align: center;
+}
+.ar{
+    text-align: right;
+}
+main{
+    display: block;
+    max-width: 52ch;
+    width: auto;
+    margin: auto;
+}
+.red{
+    color: #f33333;
+}
+blockquote{
+    display: block;
+    border: 2px dashed #cfefcf;
+    padding: 1rem;
+    margin: 1rem 0 2rem;
+    font-size: 1.3rem;
+    font-weight: 100;
+    line-height: 1.3;
+
+    word-wrap: break-word;
+    white-space:pre;
+    white-space:pre-wrap;
+    white-space: pre-line;
+}
+table{
+    margin: 3rem auto;
+    border-collapse: collapse;
+    border: 1px solid rgba(0,0,0,0.2);
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+tr{
+    border-bottom: 1px solid rgba(0,0,0,0.2);
+}
+th,
+td{
+    padding: 2px 8px;
+}
+caption,
+thead,
+tfoot{
+    opacity: .6;
+}
+caption{
+    font-size: 2.4rem;
+}

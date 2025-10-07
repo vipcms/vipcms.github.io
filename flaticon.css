@@ -1,0 +1,83 @@
+	/*
+  	Flaticon icon font: Flaticon
+  	Creation date: 29/09/2016 14:18
+  	*/
+
+@font-face {
+  font-family: "Flaticon";
+  src: url("./Flaticon.eot");
+  src: url("./Flaticon.eot?#iefix") format("embedded-opentype"),
+       url("./Flaticon.woff") format("woff"),
+       url("./Flaticon.ttf") format("truetype"),
+       url("./Flaticon.svg#Flaticon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  @font-face {
+	font-family:"Flaticon";
+	src: url("./Flaticon.svg#Flaticon") format("svg");
+  }
+}
+
+[class^="flaticon-"]:before, [class*=" flaticon-"]:before,
+[class^="flaticon-"]:after, [class*=" flaticon-"]:after {
+	font-family: Flaticon;
+	display:block;
+	font-size:24px;
+	font-style: normal;
+	min-height:32px;
+	min-width:44px;
+	line-height:1.5;
+}
+
+.flaticon-ab:before { content: "\f100"; }
+.flaticon-air:before { content: "\f101"; }
+.flaticon-auto:before { content: "\f102"; }
+.flaticon-bonus:before { content: "\f103"; }
+.flaticon-boot:before { content: "\f104"; }
+.flaticon-box:before { content: "\f105"; }
+.flaticon-box-o:before { content: "\f106"; }
+.flaticon-call:before { content: "\f107"; }
+.flaticon-clock:before { content: "\f108"; }
+.flaticon-coupon:before { content: "\f109"; }
+.flaticon-diamond:before { content: "\f10a"; }
+.flaticon-faq:before { content: "\f10b"; }
+.flaticon-fb:before { content: "\f10c"; }
+.flaticon-g:before { content: "\f10d"; }
+.flaticon-gift:before { content: "\f10e"; }
+.flaticon-gruz:before { content: "\f10f"; }
+.flaticon-h:before { content: "\f110"; }
+.flaticon-in:before { content: "\f111"; }
+.flaticon-instagram:before { content: "\f112"; }
+.flaticon-jd:before { content: "\f113"; }
+.flaticon-map:before { content: "\f114"; }
+.flaticon-map-p:before { content: "\f115"; }
+.flaticon-o:before { content: "\f116"; }
+.flaticon-ok:before { content: "\f117"; }
+.flaticon-p:before { content: "\f118"; }
+.flaticon-phone:before { content: "\f119"; }
+.flaticon-phone-24:before { content: "\f11a"; }
+.flaticon-phone-sms:before { content: "\f11b"; }
+.flaticon-raketa:before { content: "\f11c"; }
+.flaticon-search:before { content: "\f11d"; }
+.flaticon-shield:before { content: "\f11e"; }
+.flaticon-shopping-cart:before { content: "\f11f"; }
+.flaticon-skype:before { content: "\f120"; }
+.flaticon-sms:before { content: "\f121"; }
+.flaticon-social:before { content: "\f122"; }
+.flaticon-speedometer:before { content: "\f123"; }
+.flaticon-star:before { content: "\f124"; }
+.flaticon-t:before { content: "\f125"; }
+.flaticon-tag:before { content: "\f126"; }
+.flaticon-time:before { content: "\f127"; }
+.flaticon-time-1:before { content: "\f128"; }
+.flaticon-tool:before { content: "\f129"; }
+.flaticon-transport:before { content: "\f12a"; }
+.flaticon-transport-1:before { content: "\f12b"; }
+.flaticon-tw:before { content: "\f12c"; }
+.flaticon-vk:before { content: "\f12d"; }
+.flaticon-whatsapp:before { content: "\f12e"; }
+.flaticon-world:before { content: "\f12f"; }
+.flaticon-youtube:before { content: "\f130"; }

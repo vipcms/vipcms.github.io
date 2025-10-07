@@ -1,0 +1,983 @@
+/* © Kalinin by 2828.ru for shaters.ru */@font-face {
+	font-family:Light;src:url(/shatters/pfdindisplaypro-light.ttf);
+}
+
+@font-face {
+	font-family:Bold;src:url(/shatters/pfdindisplaypro-bold.ttf);
+}
+
+@font-face {
+	font-family:Regular;src:url(/shatters/pfdindisplaypro-reg.ttf);
+}
+
+@font-face {
+	font-family:Thin;src:url(/shatters/pfdindisplaypro-thin.ttf);
+}
+
+@font-face {
+	font-family:LightItalic;src:url(/shatters/pfdindisplaypro-lightital.ttf);
+}
+
+* {
+	font: inherit;
+	line-height: inherit;
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+	color: inherit;
+	border: none;
+	outline: none;
+	-webkit-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+}
+
+*,::before,::after {
+	box-sizing: border-box;
+}
+
+html,body {
+	width: 100%;
+	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+body {
+	font-family: Light,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+	font-size: 18px;
+	font-weight: 100;
+	line-height: 1.54;
+	color: #030303;
+	background: #f9f9f9;
+	background-size: 100% auto;
+}
+
+div {
+	cursor: default;
+	user-select: none;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+a,[type="button"],[type="submit"] {
+	cursor: pointer;
+}
+
+.fc {
+	flex-flow: column nowrap;
+}
+
+.fc,.mnu,#dn,#m dl,a.o,.b,.b .e {
+	display: flex;
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -ms-flexbox;
+}
+
+#up,#dn,.mnu {
+	width: 100%;
+	color: #d8d8d8;
+	background-color: #000;
+}
+
+#up {
+	order: 1;
+}
+
+#m {
+	order: 5;
+}
+
+.mnu {
+	justify-content: center;
+	align-items: stretch;
+	align-content: stretch;
+}
+
+.h a {
+	padding: 10px;
+	text-align: center;
+}
+
+.h .ss {
+	font-size: 15px!important;
+}
+
+.mnu {
+/*font-family:Thin;*/
+	font-size: 18px;
+	line-height: 1;
+	background: #000;
+	flex-flow: row wrap;
+	border-top: 1px solid #656565;
+}
+
+.mnu a {
+	display: inline-block;
+	padding: 16px 15px 15px;
+	white-space: nowrap;
+	text-transform: uppercase;
+	text-overflow: ellipsis;
+}
+
+.mnu > a.a,.inf:focus,#dn a:hover,#up a:hover {
+	color: #f03e00;
+}
+
+.ext {
+	position: relative;
+	padding: 10px;
+	background-image: url(/shatters/bg-mainscreen.png);
+	background-repeat: no-repeat;
+	background-position: center bottom;
+	background-size: auto 100%;
+}
+
+.ext q {
+	font-family: Regular;
+	position: absolute;
+	top: 10%;
+	left: 0;
+	display: block;
+	overflow: hidden;
+	max-width: 320px;
+	padding: 15px;
+	animation: kl 3s;
+	text-align: left;
+	color: #000;
+	background-color: rgba(255,255,255,.5);
+	text-shadow: 1px 1px 9px #fff;
+}
+
+.ext form input[type="submit"]:hover,.ext q:hover {
+	background: #ef3f00;
+	color: #fff;
+}
+
+.ext form {
+	line-height: 1.2;
+	width: 300px;
+	height: 410px;
+	margin: 0 20px 0 auto;
+	padding: 10px 0 0;
+	text-align: center;
+	color: #f20200;
+	background-image: url(/shatters/bg-form.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+}
+
+.ext form p,.ext form input {
+	display: inline-block;
+	width: 220px;
+	margin: 5px auto;
+	padding: 10px;
+	text-align: center;
+}
+
+.ext form input {
+	font-family: Light;
+	font-size: 18px;
+	margin-bottom: 10px;
+	border: 1px solid #ef3f00;
+	border-radius: 4px;
+}
+
+.ext form input[type="submit"] {
+	background: #ef3f00;
+	color: #fff;
+}
+
+.ext form b {
+	font-size: 24px;
+	display: block;
+	margin: 0 auto 20px;
+}
+
+#dn {
+	line-height: 1;
+	position: relative;
+	flex-flow: row wrap;
+	order: 9;
+	justify-content: center;
+}
+
+#dn > a {
+	padding: 1em;
+	color: #d8d8d8;
+	line-height: 24px;
+	font-size: 14px;
+}
+
+#dn > a[href="#up"] {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	height: 2.5em;
+	margin: 10px 0 0 0;
+	padding: 0;
+	text-align: center;
+}
+
+#dn > a[href="#up"] u {
+	position: relative;
+	display: inline-block;
+	width: 2em;
+	height: 2em;
+	-webkit-transition: -webkit-transform .3s;
+	transition: -webkit-transform .3s;
+	transition: transform .3s;
+	transition: transform .3s,-webkit-transform .3s;
+	-webkit-transform: scale(.75) rotate(225deg);
+	transform: scale(.75) rotate(225deg);
+	vertical-align: top;
+	vertical-align: middle;
+	border-right: 4px solid;
+	border-bottom: 4px solid;
+	background: #626262;
+	background: 50% no-repeat;
+}
+
+.ext p.ss {
+	font-size: 11px;
+	font-weight: 100;
+	line-height: 1;
+	width: 240px;
+	margin: 0;
+	text-align: left;
+	color: #000;
+}
+
+#m {
+	font-family: Light;
+	font-size: 18px;
+	padding: 15px 20px 30px;
+	color: #000;
+}
+
+#m h1,#m h2,#m h3,#m p,#m ul,#m ol,#m blockquote {
+	width: 132ch;
+	max-width: 100%;
+	margin: 15px auto 10px;
+}
+
+#m h1 {
+	font-size: 24px;
+	display: block;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+#m h2,#m h3 {
+	font-size: 24px;
+	display: block;
+	text-align: center;
+}
+
+#m blockquote {
+	font-family: LightItalic;
+	font-size: 28px;
+}
+
+#m dl {
+	margin: 0 auto 30px;
+	flex-flow: row wrap;
+	justify-content: space-between;
+	align-items: flex-start;
+}
+
+#m dt {
+	font-size: 24px;
+	font-weight: bolder;
+	line-height: 1.1;
+	margin: 30px 0 0;
+	text-align: center;
+	flex: 1 1 100%;
+}
+
+#m dd {
+	font-size: 18px;
+	padding: 30px 15px 0;
+	text-align: left;
+	flex: 0 0 auto;
+}
+
+#m dd i {
+	font-size: 24px;
+	font-weight: bolder;
+	display: block;
+	text-align: center;
+}
+
+#m dt + dt {
+	font-size: 18px;
+	font-weight: lighter;
+	margin-top: .5em;
+}
+
+#m dd b,#m dd s {
+	display: block;
+	color: #e76a50;
+}
+
+label {
+	display: block;
+	margin: 5px auto;
+}
+
+#m form,#m label,#m label > textarea {
+	display: block;
+	margin: 15px auto;
+}
+
+@media all and (orientation:portrait) {
+	body {
+		font-size: 16px;
+	}
+
+	.max {
+		display: none;
+	}
+
+	.mnu {
+		padding: 10px 0;
+	}
+
+	.h a {
+		line-height: 1;
+		padding: 10px;
+	}
+
+	.h a.logo {
+		display: block;
+		width: 129px;
+		height: 115px;
+		padding: 0;
+		text-align: center;
+		text-indent: -999em;
+		background-image: url(/i/logo/shatters2.png);
+		background-repeat: no-repeat;
+		background-position: center 15px;
+		background-size: 105px auto;
+	}
+
+	#m dd,#m dl,#m dt {
+		display: block;
+	}
+}
+
+@media screen and (max-width: 489px) {
+	#up {
+		color: #fdfdfd;
+		background: #000;
+	}
+
+	.h {
+		display: table;
+		width: 100%;
+		line-height: 16px;
+	}
+
+	.h p {
+		display: table-cell;
+		margin: 0;
+		padding: 0;
+		vertical-align: middle;
+	}
+
+	.h a.inf {
+		font-size: 18px;
+		display: block;
+		padding-left: 0px;
+		text-align: left;
+	}
+
+	.h a.inf + a.inf {
+		padding-top: 0;
+	}
+
+	.h a.logo {
+		font-size: 16px;
+		position: relative;
+		display: block;
+		text-align: left;
+		float: left;
+		margin-right: 10px;
+	}
+
+	.h .logo:after {
+		position: absolute;
+		top: 10px;
+		right: 0;
+		bottom: 10px;
+		content: "";
+		border-right: 1px solid #555;
+	}
+
+	.h .d {
+		display: none;
+	}
+}
+
+@media screen and (min-width: 490px) {
+	.h {
+		display: flex;
+		align-items: center;
+		align-content: stretch;
+		flex-flow: row wrap;
+		justify-content: space-evenly;
+	}
+
+	.h a {
+		font-style: 18px;
+		line-height: 1.1;
+		padding: 10px;
+		text-overflow: ellipsis;
+	}
+
+	.h .d {
+		text-align: left;
+		color: #939393;
+		flex: 1 2 auto;
+	}
+
+.h .logo {
+    display: inline-block;
+    min-width: 463px;
+    min-height: 82px;
+    text-indent: -999em;
+    background-image: url(/i/logo/shatters2.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: auto;
+    margin-top: 10px;
+    background-size: contain;
+    margin-bottom: 10px;
+}
+
+	#up a.inf {
+		font-size: 24px;
+		text-align: right;
+		flex: 2 0 auto;
+	}
+
+	a.inf + a {
+		white-space: nowrap;
+	}
+}
+
+@media (min-width: 800px) and (max-width: 999px) {
+	.h .d {
+		display: none;
+	}
+}
+
+@media (min-width: 999px) {
+	.mnu a {
+		font-size: 24px;
+	}
+}
+
+@media screen and (min-width: 800px) {
+	#m h1 {
+		font-size: 24px;
+		font-weight: bolder;
+		display: block;
+		text-align: center;
+		text-transform: uppercase;
+	}
+
+	.h {
+		justify-content: space-between;
+		flex-flow: row nowrap;
+	}
+
+	.h .inf {
+		padding: 15px 30px;
+	}
+
+	.mnu a {
+		margin-top: -4px;
+		padding: 20px 16px;
+		transition: all .5s ease-in-out;
+	}
+
+	.mnu a:hover {
+		background-image: url(/shatters/icon-bookmark.png);
+		background-repeat: no-repeat;
+		background-position: center top;
+	}
+
+	.mod:hover,.inf:focus + .mod,.inf:hover + .mod {
+		position: absolute;
+		z-index: 9999;
+		top: 60px;
+		right: 30px;
+		display: block;
+		width: 460px;
+		min-height: 200px;
+		opacity: .95;
+		color: #6f6f6f;
+	}
+
+	.tr dd,.mod dd {
+		display: inline-block;
+		width: 49%;
+	}
+
+	.mod dd > a {
+		display: block;
+		text-align: left;
+	}
+
+	.tr dt,.mod dt {
+		font-size: 24px;
+		display: block;
+		width: 100%;
+		padding: 15px 0;
+		text-align: center;
+	}
+
+	.mod:before {
+		position: absolute;
+		right: 30px;
+		bottom: 100%;
+		content: "";
+		border: 16px solid transparent;
+		border-bottom-color: #eff2f4;
+	}
+
+	.mod a {
+		color: #000;
+	}
+
+	.inf u {
+		position: relative;
+		display: inline-block;
+		width: .5em;
+		height: .5em;
+		margin: 0 0 0 .5em;
+		margin-top: -.33em;
+		-webkit-transition: -webkit-transform .3s;
+		transition: -webkit-transform .3s;
+		transition: transform .3s;
+		transition: transform .3s,-webkit-transform .3s;
+		-webkit-transform: scale(.75) rotate(45deg);
+		transform: scale(.75) rotate(45deg);
+		vertical-align: top;
+		vertical-align: middle;
+		opacity: .5;
+		border-right: 2px solid;
+		border-bottom: 2px solid;
+		background: 50% no-repeat;
+	}
+}
+
+.mod {
+	display: none;
+	padding: 15px 30px;
+	color: #333;
+	background: #eff2f4;
+	-webkit-box-shadow: 0 5px 5px rgba(0,0,0,.3);
+	-moz-box-shadow: 0 5px 5px rgba(0,0,0,.3);
+	box-shadow: 0 5px 5px rgba(0,0,0,.3);
+}
+
+@keyframes kl {
+	from {
+		left: -100%;
+	}
+
+	to {
+		left: 0;
+	}
+}
+
+::-webkit-input-placeholder {
+	color: #ef3f00;
+}
+
+::-moz-placeholder {
+	color: #ef3f00;
+}
+
+:-moz-placeholder {
+	color: #ef3f00;
+}
+
+:-ms-input-placeholder {
+	color: #ef3f00;
+}
+
+.s {
+	font-size: 12px;
+}
+
+a.o {
+	font-size: 32px;
+	position: relative;
+	display: table;
+	min-width: 200px;
+	max-width: 600px;
+	min-height: 80px;
+	margin: 37px auto 30px;
+	padding: 5px 30px 15px 125px;
+	color: #adaaa5;
+	background: transparent url(/shatters/sample-shutter.jpg) left top no-repeat;
+	justify-content: center;
+	align-items: center;
+}
+
+#m > form {
+	position: relative;
+	display: block;
+	width: 320px;
+	max-width: 99%;
+	margin: 30px auto;
+	padding: 30px 15px 15px;
+	text-align: center;
+	border-radius: 3px;
+	background: #e9ebec;
+}
+
+#m > form:after {
+	position: absolute;
+	top: -30px;
+	left: 30px;
+	display: block;
+	width: 0;
+	content: "";
+	border: 15px solid transparent;
+	border-bottom-color: #e9ebec;
+}
+
+#m > form label {
+	position: relative;
+	display: block;
+	margin: 0;
+	padding: 30px 5px 5px;
+}
+
+#m > form label:hover:before {
+	line-height: 1;
+	position: absolute;
+	top: 5px;
+	left: 15px;
+	content: attr(title);
+	opacity: .8;
+}
+
+#m > form input,#m > form textarea {
+	width: 100%;
+	margin: 0;
+	padding: 5px 10px;
+	border-radius: 3px;
+}
+
+#m > form [type="submit"] {
+	width: auto;
+	padding: 5px 30px;
+	color: #fff;
+	background: #f20200;
+}
+
+#m .faq {
+	max-width: 132ch;
+	margin: 30px auto;
+	align-items: flex-start;
+	align-content: stretch;
+	align-items: stretch;
+}
+
+#m .faq dt,#m .faq dd {
+	font-size: 18px;
+	position: relative;
+	margin: 5px 0 0;
+	padding: 15px 30px;
+	text-align: left;
+	flex: 1 0 49%;
+}
+
+#m .faq dt {
+	font-family: Regular;
+}
+
+#m .faq dd {
+	border-radius: 0 6px 6px 0;
+	background: #e9ebec;
+}
+
+#m .faq dd:empty:before {
+	display: block;
+	content: "Ответ ожидается...";
+	text-align: center;
+}
+
+#m .faq dd:after {
+	position: absolute;
+	top: 15px;
+	left: -30px;
+	display: block;
+	width: 0;
+	content: "";
+	border: 15px solid transparent;
+	border-right-color: #e9ebec;
+}
+
+.mx {
+	display: none!important;
+	transition: all 3s ease-in-out;
+}
+
+.mx:target {
+	display: block!important;
+	transition: all 3s ease-in-out;
+	pointer-events: auto;
+}
+
+.b {
+	line-height: 1.25;
+	max-width: 1200px;
+	margin: 0 auto;
+	flex-flow: row wrap;
+	justify-content: center;
+}
+
+.b .e {
+	flex-direction: column;
+	max-width: 340px;
+	max-width: 100%;
+	margin: 15px;
+	text-align: center;
+	justify-content: space-between;
+}
+
+.b .e .text,.b .e .link {
+	margin-top: 2em;
+}
+
+.b .e img {
+	border-radius: 0;
+}
+
+.b .e .text {
+	flex-grow: 1;
+}
+
+.b .e a, .add-more {
+	line-height: 1.5;
+	display: block;
+	max-width: 96%;
+	margin: 10px auto;
+	padding: 10px 30px;
+	text-decoration: none;
+	color: #fff;
+	border-radius: 3px;
+	background-color: #f20200;
+	max-width: 220px;
+	cursor: pointer;
+}
+
+.q {
+	font-family: Light;
+	font-size: 15px;
+	position: fixed;
+	z-index: 99999;
+	bottom: 0;
+	width: 100%;
+	padding: 12px 16px;
+	color: #fff;
+	border-bottom: 1px solid #3c3b38;
+	background-color: #2c2b29;
+}
+
+.q button {
+	float: right;
+	padding: 0 16px;
+	transition: .1s ease-out;
+	transition-property: border-color,border-width,background-color;
+	text-align: center;
+	vertical-align: middle;
+	color: #fff;
+	border: 1px solid #828282;
+	border-radius: 3px;
+	background: transparent;
+	touch-action: manipulation;
+}
+
+p.img {
+	text-align: center;
+}
+
+.img img {
+	overflow: hidden;
+	max-width: 325px;
+	height: auto;
+	margin: 15px auto;
+	width: 100%;
+}
+
+#m ul {
+	padding: 0px;
+	list-style-position: inside;
+}
+
+#m ul li {
+	position: relative;
+	min-height: 30px;
+	margin: 1px auto;
+	padding: 5px 15px;
+	list-style: none;
+	background: #e9ebec;
+}
+
+#m ul li::before {
+	position: absolute;
+	top: .5em;
+	left: -1em;
+	display: block;
+	width: 0;
+	content: "";
+	border: .5em solid transparent;
+	border-right-color: #e9ebec;
+}
+
+.icon {
+	text-align: center;
+}
+
+.icon img {
+	max-width: 100%;
+	margin: auto;
+}
+
+p.img-3col {
+	text-align: center;
+}
+
+p.img-3col img {
+	max-width: 325px;
+	display: inline-block;
+	width: 32%;
+}
+
+@media screen and (max-width: 650px) {
+	#dn .mnu {
+		background: 000;
+		padding-bottom: 0px !important;
+	}
+
+	#dn > a {
+		width: 100%;
+		display: block;
+		margin: 0px 20px;
+		padding: 10px 0px;
+		border-bottom: 1px solid #656565;
+	}
+
+	#dn .mnu a {
+		width: 100%;
+		display: block;
+		border-bottom: 1px solid #656565;
+		margin: 0px 20px;
+		padding: 15px 0px;
+		text-transform: none;
+		font-size: 14px;
+	}
+
+	#dn .mnu {
+		padding-bottom: 25px;
+	}
+
+	#dn {
+		justify-content: left;
+	}
+
+	a.i-facebook, a.i-instagram, a.i-youtube {
+		width: 40px !important;
+		height: 40px !important;
+		margin-top: 0;
+		border: none !important;
+	}
+
+	a.copiright {
+		border: none !important;
+	}
+
+	p.img-3col img {
+		width: 325px;
+		display: block;
+		margin: 0 auto 10px;
+	}
+}
+
+a.i-facebook {
+	background: url(fb.svg);
+	width: 20px;
+	height: 20px;
+	display: inline-block !important;
+	margin: 10px 5px 0px 20px!important;
+}
+
+a.i-instagram {
+	background: url(ig.svg);
+	width: 20px;
+	height: 20px;
+	display: inline-block !important;
+	margin: 10px 5px 0px 5px !important;
+}
+
+a.i-youtube {
+	background: url(yt.svg);
+	width: 20px;
+	height: 20px;
+	display: inline-block !important;
+	margin: 10px 5px 0px 5px !important;
+	background-size: 100%;
+}
+
+.blog {
+	text-align: center;
+	display: block;
+}
+
+.blog dt,.blog dd {
+	display: block;
+	max-width: 100%;
+	width: 132ch;
+}
+
+#m .blog dd {
+	margin: auto;
+}
+
+.kontakty-info p:before {
+	content: "";
+	width: 5px;
+	height: 5px;
+	display: inline-block;
+	background: #000;
+	border-radius: 50%;
+	vertical-align: middle;
+	margin-right: 10px;
+}
+
+
+/*
+.h .logo {
+    display: inline-block;
+    min-width: 463px;
+    min-height: 82px;
+    text-indent: -999em;
+    background-image: url(/i/logo/shatters2.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: auto;
+    margin-top: 10px;
+    background-size: contain;
+    margin-bottom: 10px;
+}
+*/
